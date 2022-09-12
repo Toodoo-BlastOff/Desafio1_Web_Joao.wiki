@@ -1,22 +1,23 @@
-DESCRIÇÃO:
-A TooDoo, uma empresa de desenvolvimento de software possui um
-programa de treinamento chamado BlastOff, com objetivo de preparar
-jovens universitários para serem os novos programadores e
-desenvolvedores no futuro. Com tudo a TooDoo resolveu expandir o
-projeto BlastOff criando um projeto chamado Curiosidades trazendo
-conteúdos escritos por professores, físicos, executivos, designers,
-desenvolvedores de software e hardware, especialistas no âmbito geral, a
-fim de prover conteúdo de confiança e sempre atualizado.
+# DESCRIÇÃO:
+_A TooDoo, uma empresa de desenvolvimento de software possui um_
+_programa de treinamento chamado BlastOff, com objetivo de preparar_
+_jovens universitários para serem os novos programadores e_
+_desenvolvedores no futuro. Com tudo a TooDoo resolveu expandir o_
+_projeto BlastOff criando um projeto chamado Curiosidades trazendo_
+_conteúdos escritos por professores, físicos, executivos, designers,_
+_desenvolvedores de software e hardware, especialistas no âmbito geral, a_
+_fim de prover conteúdo de confiança e sempre atualizado._ 
 
 Como desafio, você que é aluno do BlastOff na stack de desenvolvimento frontend
 web, deve criar o site Curiosidades cujo layout desenhado pelo UX da TooDoo se
 encontra no link abaixo: 
 
-Design:
+## Design:
 https://www.figma.com/file/kzLrjXJiGjR5OOQFSYRTbm/Desafio-Toodoo-%7C-Web?
 node-id=0%3A1
 
-Simulação:
+## Simulação:
+
 https://www.figma.com/proto/kzLrjXJiGjR5OOQFSYRTbm/Desafio-Toodoo-%7C-Web?
 node-id=1%3A2&scaling=scale-down-width&page-id=0%3A1&starting-point-nodeid=1%3A2
 
