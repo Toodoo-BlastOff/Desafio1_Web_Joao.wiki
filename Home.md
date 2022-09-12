@@ -13,11 +13,11 @@ web, deve criar o site Curiosidades cujo layout desenhado pelo UX da TooDoo se
 encontra no link abaixo: 
 
 ## Design:
-<https://www.figma.com/file/kzLrjXJiGjR5OOQFSYRTbm/Desafio-Toodoo-%7C-Web?node-id=0%3A1
+https://www.figma.com/file/kzLrjXJiGjR5OOQFSYRTbm/Desafio-Toodoo-%7C-Web?node-id=0%3A1
 
 ## Simulação:
 
-<https://www.figma.com/proto/kzLrjXJiGjR5OOQFSYRTbm/Desafio-Toodoo-%7C-Web?node-id=1%3A2&scaling=scale-down-width&page-id=0%3A1&starting-point-nodeid=1%3A2>
+https://www.figma.com/proto/kzLrjXJiGjR5OOQFSYRTbm/Desafio-Toodoo-%7C-Web?node-id=1%3A2&scaling=scale-down-width&page-id=0%3A1&starting-point-nodeid=1%3A2
 
 Na página de espaço, você deve consumir uma API para trazer as informações dos
 lançamentos e foguetes, nesse, as imagens se encontram também na API, e para os
